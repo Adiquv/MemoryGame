@@ -1,0 +1,7 @@
+﻿<Window x:Class="MemoryGame.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Поиск парных карточек" Height="650" Width="850"
+        WindowStartupLocation="CenterScreen">
+    <Grid x:Name="MainGrid"/>
+</Window>
